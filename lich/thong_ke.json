@@ -1,6 +1,61 @@
 {
- "cap_nhat": "2026-11-28T07:50:41.094624+00:00",
+ "cap_nhat": "2026-11-28T20:04:41.471352+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-28T12:31:11.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-28T13:09:32.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-28T13:09:06.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cổng inox treo cẩu trục – kiểm tra trước khi giao\n\nBộ cổng inox to thế này, anh em xưởng m",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-11-28T13:09:20.479Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cổng inox to thế này phải nhấc bằng cẩu trục 💪 Treo lên, xoay đủ các mặt, kiểm tra kỹ rồi ",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-11-28T03:58:16.000Z",
@@ -66,6 +121,49 @@
     "Replies": 0,
     "Reactions": 0,
     "Shares": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-11-28T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Hộp cắt khe sẵn thế này, anh em thợ về chỉ việc hàn – anh em nào đang cần? Gửi cho anh em ",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-11-28T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cắt laser ống hộp, khe cắm nan vừa khít – gia công sắt inox Bắc Ninh. Tập 12 #cokhiminhkie",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-28T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Hộp cắt khe sẵn thế này, anh em thợ về chỉ việc hàn – anh em nào đang cần? Gửi cho anh em ",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
    }
   },
   {
@@ -2949,6 +3047,49 @@
    }
   },
   {
+   "kenh": "facebook",
+   "gio": "2026-11-30T04:00:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Làm mái kính hoa sắt: làm luôn cho nhanh, hay xem bản vẽ 3D rồi mới làm?\nKhung hộp vuông, ",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-11-30T04:00:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Làm mái kính hoa sắt: làm luôn cho nhanh, hay xem bản vẽ 3D rồi mới làm?\nKhung hộp vuông, ",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-11-30T04:00:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Mái kính hoa văn cắt laser: làm luôn hay xem 3D trước? Gửi số đo, em vẽ mẫu – Zalo 0973 92",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
+  {
    "kenh": "youtube",
    "gio": "2026-11-29T04:00:00.000Z",
    "trang_thai": "scheduled",
@@ -2990,12 +3131,14 @@
     "Watch Time (min)": 0,
     "Avg. Watch Time (sec)": 0
    }
-  },
+  }
+ ],
+ "loi": [
   {
    "kenh": "youtube",
-   "gio": "2026-11-28T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Hộp cắt khe sẵn thế này, anh em thợ về chỉ việc hàn – anh em nào đang cần? Gửi cho anh em ",
+   "gio": "2026-11-28T13:10:00.641Z",
+   "trang_thai": "error",
+   "noi_dung": "Bộ cổng inox to thế này, anh em xưởng mình phải dùng cẩu trục nhấc lên. Treo lên, xoay đủ ",
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
@@ -3003,39 +3146,6 @@
     "Video Views": 0
    }
   },
-  {
-   "kenh": "tiktok",
-   "gio": "2026-11-28T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Cắt laser ống hộp, khe cắm nan vừa khít – gia công sắt inox Bắc Ninh. Tập 12 #cokhiminhkie",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2026-11-28T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Hộp cắt khe sẵn thế này, anh em thợ về chỉ việc hàn – anh em nào đang cần? Gửi cho anh em ",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  }
- ],
- "loi": [
   {
    "kenh": "youtube",
    "gio": "2026-11-23T12:30:00.000Z",
