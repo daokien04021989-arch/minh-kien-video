@@ -1,6 +1,73 @@
 {
- "cap_nhat": "2026-11-29T07:28:59.459445+00:00",
+ "cap_nhat": "2026-11-29T20:32:27.910564+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-29T12:31:02.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-29T12:31:29.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-29T12:30:30.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cắt laser ống inox lỗ thoi theo bản vẽ\n\nMột lô ống inox vừa ra máy, lỗ thoi cắt sẵn đúng b",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-11-29T12:31:15.211Z",
+   "trang_thai": "sent",
+   "noi_dung": "Một lô ống inox vừa ra máy, lỗ thoi cắt sẵn đúng bản vẽ. Anh em thợ mang về chỉ việc cắm n",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-11-29T12:30:46.319Z",
+   "trang_thai": "sent",
+   "noi_dung": "Lô ống inox vừa cắt laser xong, lỗ thoi đúng bản vẽ – thợ về chỉ việc cắm nan rồi hàn. Gửi",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-11-29T04:01:01.000Z",
@@ -11,6 +78,37 @@
     "Replies": 0,
     "Reactions": 0,
     "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-11-29T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Làm cổng, lan can: nhà anh chị chọn hộp kẽm hay hộp inox? Gửi cho anh em thợ đang cần 👇\nHà",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-11-29T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Hộp kẽm hay hộp inox cho lan can, cổng? Gia công sắt inox, cắt laser ống hộp Bắc Ninh. Tập",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
    }
   },
   {
@@ -3145,49 +3243,6 @@
    }
   },
   {
-   "kenh": "youtube",
-   "gio": "2026-11-29T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Làm cổng, lan can: nhà anh chị chọn hộp kẽm hay hộp inox? Gửi cho anh em thợ đang cần 👇\nHà",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2026-11-29T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Làm cổng, lan can: nhà anh chị chọn hộp kẽm hay hộp inox? Gửi cho anh em thợ đang cần 👇\nHà",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  },
-  {
-   "kenh": "tiktok",
-   "gio": "2026-11-29T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Hộp kẽm hay hộp inox cho lan can, cổng? Gia công sắt inox, cắt laser ống hộp Bắc Ninh. Tập",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
-   }
-  },
-  {
    "kenh": "facebook",
    "gio": "2026-11-30T04:00:00.000Z",
    "trang_thai": "scheduled",
@@ -3237,6 +3292,18 @@
    "gio": "2026-11-29T01:32:19.346Z",
    "trang_thai": "error",
    "noi_dung": "Bộ cổng inox to thế này, anh em xưởng mình phải dùng cẩu trục nhấc lên. Treo lên, xoay đủ ",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-11-29T12:30:00.000Z",
+   "trang_thai": "error",
+   "noi_dung": "Làm cổng, lan can: nhà anh chị chọn hộp kẽm hay hộp inox? Gửi cho anh em thợ đang cần 👇\nHà",
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
