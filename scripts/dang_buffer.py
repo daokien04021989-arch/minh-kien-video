@@ -59,6 +59,8 @@ for f in sorted(glob.glob("lich/*.json")):
     name = os.path.basename(f)
     done_path = f"lich/da_dang/{name}"
     job = json.load(open(f, encoding="utf-8"))
+    if "due_at" not in job:
+        continue   # bỏ qua file không phải lịch đăng (vd. thong_ke.json)
     done = json.load(open(done_path, encoding="utf-8")) if os.path.exists(done_path) else {}
     if job.get("huy_cu"):
         huy_bai(job, done)
