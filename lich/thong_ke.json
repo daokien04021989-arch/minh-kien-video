@@ -1,6 +1,18 @@
 {
- "cap_nhat": "2026-12-05T20:30:56.542021+00:00",
+ "cap_nhat": "2026-12-06T07:35:55.824536+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-06T04:01:30.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-05T12:30:52.000Z",
@@ -15,9 +27,9 @@
   },
   {
    "kenh": "facebook",
-   "gio": "2026-12-05T12:30:00.000Z",
+   "gio": "2026-12-06T04:00:00.000Z",
    "trang_thai": "sent",
-   "noi_dung": "Nan tai cắm khít vào khe, khỏi mài khỏi chỉnh – anh em thợ thấy sao? Gửi cho anh em thợ đa",
+   "noi_dung": "Cây hộp to cần đục hàng chục lỗ: khoan tay (A) hay cho máy laser chạy theo file (B)? Anh e",
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
@@ -26,6 +38,49 @@
     "Reach": 0,
     "Shares": 0,
     "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-06T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cây hộp to cần đục hàng chục lỗ: khoan tay (A) hay cho máy laser chạy theo file (B)? Anh e",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-06T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Đục hàng chục lỗ trên cây hộp to: khoan tay hay laser? Cắt laser ống hộp Bắc Ninh – Tập 18",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-05T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Nan tai cắm khít vào khe, khỏi mài khỏi chỉnh – anh em thợ thấy sao? Gửi cho anh em thợ đa",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0.56,
+    "Impressions": 177,
+    "Reach": 157,
+    "Shares": 0,
+    "Clicks": 1
    }
   },
   {
@@ -89,8 +144,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 123,
-    "Reach": 107,
+    "Impressions": 128,
+    "Reach": 109,
     "Shares": 0,
     "Clicks": 0
    }
@@ -132,8 +187,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 31,
-    "Reach": 25,
+    "Impressions": 35,
+    "Reach": 27,
     "Shares": 0,
     "Clicks": 0
    }
@@ -223,8 +278,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 75,
-    "Reach": 68,
+    "Impressions": 77,
+    "Reach": 70,
     "Shares": 0,
     "Clicks": 0
    }
@@ -278,8 +333,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 133,
-    "Reach": 121,
+    "Impressions": 135,
+    "Reach": 123,
     "Shares": 0,
     "Clicks": 0
    }
@@ -321,8 +376,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 101,
-    "Reach": 92,
+    "Impressions": 102,
+    "Reach": 93,
     "Shares": 0,
     "Clicks": 0
    }
@@ -376,8 +431,8 @@
     "Reactions": 4,
     "Comments": 0,
     "Eng. Rate": 0.54,
-    "Impressions": 919,
-    "Reach": 810,
+    "Impressions": 921,
+    "Reach": 813,
     "Shares": 0,
     "Clicks": 1
    }
@@ -407,8 +462,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 29,
-    "Reach": 27,
+    "Impressions": 31,
+    "Reach": 29,
     "Shares": 0,
     "Clicks": 0
    }
@@ -450,8 +505,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 276,
-    "Reach": 240,
+    "Impressions": 278,
+    "Reach": 242,
     "Shares": 0,
     "Clicks": 0
    }
@@ -517,8 +572,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0.43,
-    "Impressions": 232,
-    "Reach": 205,
+    "Impressions": 234,
+    "Reach": 207,
     "Shares": 0,
     "Clicks": 1
    }
@@ -576,8 +631,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 132,
-    "Reach": 117,
+    "Impressions": 133,
+    "Reach": 118,
     "Shares": 0,
     "Clicks": 0
    }
@@ -603,8 +658,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 57,
-    "Reach": 29,
+    "Impressions": 58,
+    "Reach": 30,
     "Shares": 0,
     "Clicks": 0
    }
@@ -658,7 +713,7 @@
     "Reactions": 1,
     "Comments": 0,
     "Eng. Rate": 0.4,
-    "Impressions": 248,
+    "Impressions": 249,
     "Reach": 213,
     "Shares": 0,
     "Clicks": 0
@@ -737,8 +792,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 8,
-    "Reach": 8,
+    "Impressions": 9,
+    "Reach": 9,
     "Shares": 0,
     "Clicks": 0
    }
@@ -764,7 +819,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 216,
+    "Impressions": 217,
     "Reach": 203,
     "Shares": 0,
     "Clicks": 0
@@ -823,8 +878,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 169,
-    "Reach": 154,
+    "Impressions": 170,
+    "Reach": 155,
     "Shares": 0,
     "Clicks": 0
    }
@@ -866,8 +921,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 93,
-    "Reach": 86,
+    "Impressions": 94,
+    "Reach": 87,
     "Shares": 0,
     "Clicks": 0
    }
@@ -909,8 +964,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 68,
-    "Reach": 54,
+    "Impressions": 69,
+    "Reach": 55,
     "Shares": 0,
     "Clicks": 0
    }
@@ -1252,7 +1307,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 46,
+    "Impressions": 48,
     "Reach": 26,
     "Shares": 0,
     "Clicks": 0
@@ -1642,7 +1697,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 435,
+    "Impressions": 438,
     "Reach": 362,
     "Shares": 0,
     "Clicks": 0
@@ -3460,49 +3515,6 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2026-12-06T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Cây hộp to cần đục hàng chục lỗ: khoan tay (A) hay cho máy laser chạy theo file (B)? Anh e",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  },
-  {
-   "kenh": "youtube",
-   "gio": "2026-12-06T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Cây hộp to cần đục hàng chục lỗ: khoan tay (A) hay cho máy laser chạy theo file (B)? Anh e",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0
-   }
-  },
-  {
-   "kenh": "tiktok",
-   "gio": "2026-12-06T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Đục hàng chục lỗ trên cây hộp to: khoan tay hay laser? Cắt laser ống hộp Bắc Ninh – Tập 18",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
    }
   }
  ],
