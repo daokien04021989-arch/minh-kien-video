@@ -1,6 +1,61 @@
 {
- "cap_nhat": "2026-12-08T18:29:21.396970+00:00",
+ "cap_nhat": "2026-12-09T11:25:25.688677+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-09T04:01:08.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-09T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cây sắt mới mua về, sao máy laser lại cắt bỏ 3 li đầu tiên? Anh em thợ đoán thử rồi bình l",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-09T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Vì sao đầu cây sắt phải cắt bỏ 3 li? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 2",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-09T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cây sắt mới mua về, sao máy laser lại cắt bỏ 3 li đầu tiên? Anh em thợ đoán thử rồi bình l",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-07T12:31:19.000Z",
@@ -22,8 +77,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 225,
-    "Reach": 201,
+    "Impressions": 244,
+    "Reach": 211,
     "Shares": 0,
     "Clicks": 0
    }
@@ -77,8 +132,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 19,
-    "Reach": 6,
+    "Impressions": 20,
+    "Reach": 7,
     "Shares": 0,
     "Clicks": 0
    }
@@ -143,9 +198,9 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0.44,
-    "Impressions": 229,
-    "Reach": 207,
+    "Eng. Rate": 0.43,
+    "Impressions": 230,
+    "Reach": 208,
     "Shares": 0,
     "Clicks": 0
    }
@@ -187,8 +242,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0.42,
-    "Impressions": 236,
-    "Reach": 202,
+    "Impressions": 237,
+    "Reach": 203,
     "Shares": 0,
     "Clicks": 1
    }
@@ -541,8 +596,8 @@
     "Reactions": 4,
     "Comments": 0,
     "Eng. Rate": 0.54,
-    "Impressions": 922,
-    "Reach": 813,
+    "Impressions": 923,
+    "Reach": 814,
     "Shares": 0,
     "Clicks": 1
    }
@@ -615,7 +670,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 281,
+    "Impressions": 282,
     "Reach": 244,
     "Shares": 0,
     "Clicks": 0
