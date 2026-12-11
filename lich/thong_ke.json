@@ -1,6 +1,61 @@
 {
- "cap_nhat": "2026-12-10T22:47:19.616811+00:00",
+ "cap_nhat": "2026-12-11T15:08:42.814512+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-11T04:00:51.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-11T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Anh em thợ có biết vì sao đoạn cuối cây sắt hay bị chừa lại không? Gửi cho anh em thợ đang",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-11T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Anh em thợ có biết vì sao đoạn cuối cây sắt hay bị chừa lại không? Gửi cho anh em thợ đang",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-11T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Vì sao đuôi cây sắt hay chừa lại? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 21 #",
+   "so_lieu": {
+    "Reactions": 5,
+    "Comments": 0,
+    "Eng. Rate": 5.15,
+    "Video Views": 97,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 12.35,
+    "Avg. Watch Time (sec)": 6.13
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-09T04:01:08.000Z",
@@ -36,12 +91,12 @@
    "so_lieu": {
     "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 1.96,
-    "Video Views": 102,
+    "Eng. Rate": 1.92,
+    "Video Views": 104,
     "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 9.67,
-    "Avg. Watch Time (sec)": 5.18
+    "Reach": 95,
+    "Watch Time (min)": 9.87,
+    "Avg. Watch Time (sec)": 5.1
    }
   },
   {
@@ -91,12 +146,12 @@
    "so_lieu": {
     "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 4.4,
-    "Video Views": 91,
+    "Eng. Rate": 4.35,
+    "Video Views": 92,
     "Shares": 0,
     "Reach": 91,
-    "Watch Time (min)": 5.42,
-    "Avg. Watch Time (sec)": 3.29
+    "Watch Time (min)": 5.47,
+    "Avg. Watch Time (sec)": 3.25
    }
   },
   {
@@ -161,9 +216,9 @@
     "Eng. Rate": 2.13,
     "Video Views": 141,
     "Shares": 0,
-    "Reach": 134,
-    "Watch Time (min)": 15.62,
-    "Avg. Watch Time (sec)": 6.25
+    "Reach": 138,
+    "Watch Time (min)": 15.68,
+    "Avg. Watch Time (sec)": 6.19
    }
   },
   {
@@ -229,8 +284,8 @@
     "Video Views": 118,
     "Shares": 0,
     "Reach": 115,
-    "Watch Time (min)": 18.37,
-    "Avg. Watch Time (sec)": 7.93
+    "Watch Time (min)": 18.42,
+    "Avg. Watch Time (sec)": 7.9
    }
   },
   {
@@ -271,9 +326,9 @@
     "Eng. Rate": 2.02,
     "Video Views": 99,
     "Shares": 0,
-    "Reach": 94,
-    "Watch Time (min)": 9.03,
-    "Avg. Watch Time (sec)": 4.64
+    "Reach": 99,
+    "Watch Time (min)": 9.1,
+    "Avg. Watch Time (sec)": 4.63
    }
   },
   {
@@ -326,7 +381,7 @@
     "Eng. Rate": 2.7,
     "Video Views": 111,
     "Shares": 0,
-    "Reach": 108,
+    "Reach": 110,
     "Watch Time (min)": 7.03,
     "Avg. Watch Time (sec)": 3.28
    }
@@ -512,12 +567,12 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0.83,
-    "Video Views": 120,
+    "Eng. Rate": 0.82,
+    "Video Views": 122,
     "Shares": 0,
-    "Reach": 111,
-    "Watch Time (min)": 9.68,
-    "Avg. Watch Time (sec)": 4.4
+    "Reach": 115,
+    "Watch Time (min)": 9.95,
+    "Avg. Watch Time (sec)": 4.39
    }
   },
   {
@@ -613,9 +668,9 @@
     "Eng. Rate": 3.36,
     "Video Views": 119,
     "Shares": 0,
-    "Reach": 118,
+    "Reach": 119,
     "Watch Time (min)": 15.9,
-    "Avg. Watch Time (sec)": 6.58
+    "Avg. Watch Time (sec)": 6.53
    }
   },
   {
@@ -754,9 +809,9 @@
     "Eng. Rate": 1.96,
     "Video Views": 102,
     "Shares": 0,
-    "Reach": 101,
+    "Reach": 102,
     "Watch Time (min)": 7.67,
-    "Avg. Watch Time (sec)": 3.77
+    "Avg. Watch Time (sec)": 3.74
    }
   },
   {
@@ -840,9 +895,9 @@
     "Eng. Rate": 4.85,
     "Video Views": 103,
     "Shares": 0,
-    "Reach": 102,
-    "Watch Time (min)": 8.47,
-    "Avg. Watch Time (sec)": 4.13
+    "Reach": 103,
+    "Watch Time (min)": 8.48,
+    "Avg. Watch Time (sec)": 4.1
    }
   },
   {
@@ -998,12 +1053,12 @@
    "so_lieu": {
     "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 3.6,
-    "Video Views": 139,
+    "Eng. Rate": 3.52,
+    "Video Views": 142,
     "Shares": 0,
-    "Reach": 136,
-    "Watch Time (min)": 10.17,
-    "Avg. Watch Time (sec)": 3.79
+    "Reach": 137,
+    "Watch Time (min)": 10.28,
+    "Avg. Watch Time (sec)": 3.81
    }
   },
   {
@@ -1112,8 +1167,8 @@
    "so_lieu": {
     "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 4.12,
-    "Video Views": 97,
+    "Eng. Rate": 4.08,
+    "Video Views": 98,
     "Shares": 0,
     "Reach": 97,
     "Watch Time (min)": 7.42,
@@ -1906,12 +1961,12 @@
    "so_lieu": {
     "Reactions": 6,
     "Comments": 1,
-    "Eng. Rate": 2.65,
-    "Video Views": 264,
+    "Eng. Rate": 2.57,
+    "Video Views": 272,
     "Shares": 0,
-    "Reach": 192,
-    "Watch Time (min)": 16.82,
-    "Avg. Watch Time (sec)": 4.59
+    "Reach": 219,
+    "Watch Time (min)": 18.1,
+    "Avg. Watch Time (sec)": 4.28
    }
   },
   {
@@ -1993,9 +2048,9 @@
     "Eng. Rate": 1.56,
     "Video Views": 192,
     "Shares": 0,
-    "Reach": 191,
-    "Watch Time (min)": 25.87,
-    "Avg. Watch Time (sec)": 7.43
+    "Reach": 192,
+    "Watch Time (min)": 25.98,
+    "Avg. Watch Time (sec)": 7.42
    }
   },
   {
@@ -2021,9 +2076,9 @@
     "Eng. Rate": 3.33,
     "Video Views": 120,
     "Shares": 0,
-    "Reach": 114,
-    "Watch Time (min)": 7.5,
-    "Avg. Watch Time (sec)": 3.52
+    "Reach": 115,
+    "Watch Time (min)": 7.53,
+    "Avg. Watch Time (sec)": 3.5
    }
   },
   {
@@ -2049,9 +2104,9 @@
     "Eng. Rate": 0.8,
     "Video Views": 125,
     "Shares": 0,
-    "Reach": 121,
-    "Watch Time (min)": 8.02,
-    "Avg. Watch Time (sec)": 3.59
+    "Reach": 123,
+    "Watch Time (min)": 8.05,
+    "Avg. Watch Time (sec)": 3.55
    }
   },
   {
@@ -2065,9 +2120,9 @@
     "Eng. Rate": 1.85,
     "Video Views": 162,
     "Shares": 0,
-    "Reach": 152,
-    "Watch Time (min)": 12.03,
-    "Avg. Watch Time (sec)": 4.35
+    "Reach": 154,
+    "Watch Time (min)": 12.1,
+    "Avg. Watch Time (sec)": 4.32
    }
   },
   {
@@ -3680,49 +3735,6 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2026-12-11T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Anh em thợ có biết vì sao đoạn cuối cây sắt hay bị chừa lại không? Gửi cho anh em thợ đang",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  },
-  {
-   "kenh": "youtube",
-   "gio": "2026-12-11T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Anh em thợ có biết vì sao đoạn cuối cây sắt hay bị chừa lại không? Gửi cho anh em thợ đang",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0
-   }
-  },
-  {
-   "kenh": "tiktok",
-   "gio": "2026-12-11T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Vì sao đuôi cây sắt hay chừa lại? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 21 #",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
    }
   }
  ],
