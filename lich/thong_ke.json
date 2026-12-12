@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-11T15:08:42.814512+00:00",
+ "cap_nhat": "2026-12-12T09:36:42.139630+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -22,8 +22,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
+    "Impressions": 55,
+    "Reach": 32,
     "Shares": 0,
     "Clicks": 0
    }
@@ -37,7 +37,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 0
+    "Video Views": 263
    }
   },
   {
@@ -163,7 +163,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 233
+    "Video Views": 228
    }
   },
   {
@@ -254,8 +254,8 @@
     "Reactions": 1,
     "Comments": 0,
     "Eng. Rate": 0.43,
-    "Impressions": 230,
-    "Reach": 208,
+    "Impressions": 233,
+    "Reach": 210,
     "Shares": 0,
     "Clicks": 0
    }
@@ -651,8 +651,8 @@
     "Reactions": 4,
     "Comments": 0,
     "Eng. Rate": 0.54,
-    "Impressions": 925,
-    "Reach": 816,
+    "Impressions": 927,
+    "Reach": 817,
     "Shares": 0,
     "Clicks": 1
    }
@@ -2134,7 +2134,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 56
+    "Video Views": 57
    }
   },
   {
