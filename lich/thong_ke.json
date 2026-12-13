@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-12T09:36:42.139630+00:00",
+ "cap_nhat": "2026-12-13T04:28:37.763302+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -22,8 +22,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 55,
-    "Reach": 32,
+    "Impressions": 65,
+    "Reach": 36,
     "Shares": 0,
     "Clicks": 0
    }
@@ -37,7 +37,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 263
+    "Video Views": 255
    }
   },
   {
@@ -46,14 +46,14 @@
    "trang_thai": "sent",
    "noi_dung": "Vì sao đuôi cây sắt hay chừa lại? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 21 #",
    "so_lieu": {
-    "Reactions": 5,
+    "Reactions": 6,
     "Comments": 0,
-    "Eng. Rate": 5.15,
-    "Video Views": 97,
+    "Eng. Rate": 5.88,
+    "Video Views": 102,
     "Shares": 0,
     "Reach": 0,
-    "Watch Time (min)": 12.35,
-    "Avg. Watch Time (sec)": 6.13
+    "Watch Time (min)": 12.67,
+    "Avg. Watch Time (sec)": 5.94
    }
   },
   {
@@ -91,12 +91,12 @@
    "so_lieu": {
     "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 1.92,
-    "Video Views": 104,
+    "Eng. Rate": 1.9,
+    "Video Views": 105,
     "Shares": 0,
-    "Reach": 95,
-    "Watch Time (min)": 9.87,
-    "Avg. Watch Time (sec)": 5.1
+    "Reach": 103,
+    "Watch Time (min)": 9.9,
+    "Avg. Watch Time (sec)": 5.09
    }
   },
   {
@@ -108,7 +108,7 @@
     "Reactions": 3,
     "Comments": 0,
     "Eng. Rate": 0.36,
-    "Video Views": 825
+    "Video Views": 824
    }
   },
   {
@@ -213,12 +213,12 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 2.13,
-    "Video Views": 141,
+    "Eng. Rate": 2.11,
+    "Video Views": 142,
     "Shares": 0,
     "Reach": 138,
     "Watch Time (min)": 15.68,
-    "Avg. Watch Time (sec)": 6.19
+    "Avg. Watch Time (sec)": 6.16
    }
   },
   {
@@ -278,14 +278,14 @@
    "trang_thai": "sent",
    "noi_dung": "Đục hàng chục lỗ trên cây hộp to: khoan tay hay laser? Cắt laser ống hộp Bắc Ninh – Tập 18",
    "so_lieu": {
-    "Reactions": 4,
+    "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 3.39,
-    "Video Views": 118,
+    "Eng. Rate": 4.2,
+    "Video Views": 119,
     "Shares": 0,
-    "Reach": 115,
-    "Watch Time (min)": 18.42,
-    "Avg. Watch Time (sec)": 7.9
+    "Reach": 118,
+    "Watch Time (min)": 18.48,
+    "Avg. Watch Time (sec)": 7.87
    }
   },
   {
@@ -381,9 +381,9 @@
     "Eng. Rate": 2.7,
     "Video Views": 111,
     "Shares": 0,
-    "Reach": 110,
-    "Watch Time (min)": 7.03,
-    "Avg. Watch Time (sec)": 3.28
+    "Reach": 111,
+    "Watch Time (min)": 5.98,
+    "Avg. Watch Time (sec)": 2.76
    }
   },
   {
@@ -421,8 +421,8 @@
    "so_lieu": {
     "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 4.31,
-    "Video Views": 116,
+    "Eng. Rate": 4.27,
+    "Video Views": 117,
     "Shares": 0,
     "Reach": 116,
     "Watch Time (min)": 9.67,
@@ -567,12 +567,12 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0.82,
-    "Video Views": 122,
+    "Eng. Rate": 0.78,
+    "Video Views": 129,
     "Shares": 0,
-    "Reach": 115,
-    "Watch Time (min)": 9.95,
-    "Avg. Watch Time (sec)": 4.39
+    "Reach": 120,
+    "Watch Time (min)": 10.43,
+    "Avg. Watch Time (sec)": 4.41
    }
   },
   {
@@ -665,8 +665,8 @@
    "so_lieu": {
     "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 3.36,
-    "Video Views": 119,
+    "Eng. Rate": 3.33,
+    "Video Views": 120,
     "Shares": 0,
     "Reach": 119,
     "Watch Time (min)": 15.9,
@@ -696,8 +696,8 @@
    "so_lieu": {
     "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 4.72,
-    "Video Views": 106,
+    "Eng. Rate": 4.67,
+    "Video Views": 107,
     "Shares": 0,
     "Reach": 106,
     "Watch Time (min)": 10.72,
@@ -725,8 +725,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 285,
-    "Reach": 247,
+    "Impressions": 286,
+    "Reach": 248,
     "Shares": 0,
     "Clicks": 0
    }
@@ -1053,12 +1053,12 @@
    "so_lieu": {
     "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 3.52,
-    "Video Views": 142,
+    "Eng. Rate": 3.45,
+    "Video Views": 145,
     "Shares": 0,
-    "Reach": 137,
-    "Watch Time (min)": 10.28,
-    "Avg. Watch Time (sec)": 3.81
+    "Reach": 139,
+    "Watch Time (min)": 10.32,
+    "Avg. Watch Time (sec)": 3.77
    }
   },
   {
@@ -1961,12 +1961,12 @@
    "so_lieu": {
     "Reactions": 6,
     "Comments": 1,
-    "Eng. Rate": 2.57,
-    "Video Views": 272,
+    "Eng. Rate": 2.53,
+    "Video Views": 277,
     "Shares": 0,
-    "Reach": 219,
-    "Watch Time (min)": 18.1,
-    "Avg. Watch Time (sec)": 4.28
+    "Reach": 237,
+    "Watch Time (min)": 19.3,
+    "Avg. Watch Time (sec)": 4.21
    }
   },
   {
@@ -1989,8 +1989,8 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 2.21,
-    "Video Views": 136,
+    "Eng. Rate": 2.17,
+    "Video Views": 138,
     "Shares": 0,
     "Reach": 134,
     "Watch Time (min)": 10.4,
@@ -3735,6 +3735,49 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-13T12:30:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Anh em thợ đoán thử: mũi cắt laser hay hỏng vì đâu? A. Ống cong  B. Chỗ hàn nhô lên – bình",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-13T12:30:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Anh em thợ đoán thử: mũi cắt laser hay hỏng vì đâu? A. Ống cong  B. Chỗ hàn nhô lên – bình",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-13T12:30:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Mũi cắt laser hỏng vì đâu? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 22 #cokhimi",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
    }
   }
  ],
