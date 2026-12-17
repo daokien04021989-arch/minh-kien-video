@@ -1,6 +1,49 @@
 {
- "cap_nhat": "2026-12-16T21:04:54.941721+00:00",
+ "cap_nhat": "2026-12-17T05:53:54.670931+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-17T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Sen hoa cửa sổ đẹp thế, anh chị đoán bắt đầu từ cái gì? Gửi cho anh em thợ đoán thử nhé!\nH",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-17T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Sen hoa cửa sổ đẹp thế, anh chị đoán bắt đầu từ cái gì? Gửi cho anh em thợ đoán thử nhé!\nH",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-17T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Sen hoa cửa sổ bắt đầu từ đâu? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 24 #cok",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-15T04:01:02.000Z",
