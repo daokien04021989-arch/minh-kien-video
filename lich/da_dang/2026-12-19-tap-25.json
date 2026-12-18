@@ -1,0 +1,14 @@
+{
+ "tiktok": {
+  "id": "6b25add656327681b0c72f5a",
+  "dueAt": "2026-12-19T12:30:00.000Z"
+ },
+ "youtube": {
+  "id": "6b25add6bbeddcdd505055ef",
+  "dueAt": "2026-12-19T12:30:00.000Z"
+ },
+ "facebook": {
+  "id": "6b25add7025ce1998cbcc7f1",
+  "dueAt": "2026-12-19T12:30:00.000Z"
+ }
+}
