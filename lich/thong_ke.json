@@ -1,6 +1,49 @@
 {
- "cap_nhat": "2026-12-21T05:42:21.444609+00:00",
+ "cap_nhat": "2026-12-21T15:25:09.825404+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-21T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Góc khung hộp kín liền mạch thế này, anh em thợ đoán cắt kiểu gì? Gửi cho anh em thợ cần n",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-21T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Góc khung hộp kín liền mạch thế này, anh em thợ đoán cắt kiểu gì? Gửi cho anh em thợ cần n",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-21T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Khung cắt chéo 45 độ vì sao kín đẹp? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 2",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-19T12:31:11.000Z",
@@ -22,8 +65,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 217,
-    "Reach": 195,
+    "Impressions": 226,
+    "Reach": 199,
     "Shares": 0,
     "Clicks": 0
    }
@@ -77,8 +120,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 135,
-    "Reach": 108,
+    "Impressions": 140,
+    "Reach": 111,
     "Shares": 0,
     "Clicks": 0
    }
@@ -132,8 +175,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 44,
-    "Reach": 22,
+    "Impressions": 46,
+    "Reach": 23,
     "Shares": 0,
     "Clicks": 0
    }
@@ -187,8 +230,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 223,
-    "Reach": 206,
+    "Impressions": 224,
+    "Reach": 207,
     "Shares": 0,
     "Clicks": 0
    }
@@ -242,8 +285,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 70,
-    "Reach": 39,
+    "Impressions": 74,
+    "Reach": 40,
     "Shares": 0,
     "Clicks": 0
    }
@@ -296,9 +339,9 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 1.92,
-    "Impressions": 52,
-    "Reach": 39,
+    "Eng. Rate": 1.85,
+    "Impressions": 54,
+    "Reach": 40,
     "Shares": 0,
     "Clicks": 0
    }
@@ -352,8 +395,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 249,
-    "Reach": 211,
+    "Impressions": 250,
+    "Reach": 212,
     "Shares": 0,
     "Clicks": 0
    }
@@ -407,8 +450,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 22,
-    "Reach": 9,
+    "Impressions": 25,
+    "Reach": 11,
     "Shares": 0,
     "Clicks": 0
    }
@@ -474,8 +517,8 @@
     "Reactions": 1,
     "Comments": 0,
     "Eng. Rate": 0.43,
-    "Impressions": 234,
-    "Reach": 211,
+    "Impressions": 235,
+    "Reach": 212,
     "Shares": 0,
     "Clicks": 0
    }
@@ -517,8 +560,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0.42,
-    "Impressions": 238,
-    "Reach": 204,
+    "Impressions": 239,
+    "Reach": 205,
     "Shares": 0,
     "Clicks": 1
    }
@@ -584,8 +627,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 129,
-    "Reach": 109,
+    "Impressions": 130,
+    "Reach": 110,
     "Shares": 0,
     "Clicks": 0
    }
@@ -627,8 +670,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 36,
-    "Reach": 27,
+    "Impressions": 37,
+    "Reach": 28,
     "Shares": 0,
     "Clicks": 0
    }
@@ -718,8 +761,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 82,
-    "Reach": 73,
+    "Impressions": 86,
+    "Reach": 74,
     "Shares": 0,
     "Clicks": 0
    }
@@ -773,8 +816,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 136,
-    "Reach": 123,
+    "Impressions": 138,
+    "Reach": 125,
     "Shares": 0,
     "Clicks": 0
    }
@@ -816,8 +859,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 104,
-    "Reach": 95,
+    "Impressions": 106,
+    "Reach": 96,
     "Shares": 0,
     "Clicks": 0
    }
@@ -871,8 +914,8 @@
     "Reactions": 4,
     "Comments": 0,
     "Eng. Rate": 0.54,
-    "Impressions": 928,
-    "Reach": 819,
+    "Impressions": 931,
+    "Reach": 820,
     "Shares": 0,
     "Clicks": 1
    }
@@ -902,8 +945,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 33,
-    "Reach": 30,
+    "Impressions": 34,
+    "Reach": 31,
     "Shares": 0,
     "Clicks": 0
    }
@@ -945,8 +988,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 289,
-    "Reach": 251,
+    "Impressions": 291,
+    "Reach": 252,
     "Shares": 0,
     "Clicks": 0
    }
@@ -1011,9 +1054,9 @@
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
-    "Eng. Rate": 0.43,
-    "Impressions": 235,
-    "Reach": 207,
+    "Eng. Rate": 0.42,
+    "Impressions": 236,
+    "Reach": 208,
     "Shares": 0,
     "Clicks": 1
    }
@@ -1071,8 +1114,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 134,
-    "Reach": 119,
+    "Impressions": 135,
+    "Reach": 120,
     "Shares": 0,
     "Clicks": 0
    }
@@ -3955,49 +3998,6 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2026-12-21T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Góc khung hộp kín liền mạch thế này, anh em thợ đoán cắt kiểu gì? Gửi cho anh em thợ cần n",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  },
-  {
-   "kenh": "youtube",
-   "gio": "2026-12-21T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Góc khung hộp kín liền mạch thế này, anh em thợ đoán cắt kiểu gì? Gửi cho anh em thợ cần n",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0
-   }
-  },
-  {
-   "kenh": "tiktok",
-   "gio": "2026-12-21T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Khung cắt chéo 45 độ vì sao kín đẹp? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 2",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
    }
   }
  ],
