@@ -1,6 +1,18 @@
 {
- "cap_nhat": "2026-12-21T15:25:09.825404+00:00",
+ "cap_nhat": "2026-12-22T00:37:34.397190+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-21T12:32:22.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-21T12:30:00.000Z",
@@ -22,10 +34,10 @@
    "trang_thai": "sent",
    "noi_dung": "Góc khung hộp kín liền mạch thế này, anh em thợ đoán cắt kiểu gì? Gửi cho anh em thợ cần n",
    "so_lieu": {
-    "Reactions": 0,
+    "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0
+    "Eng. Rate": 0.19,
+    "Video Views": 523
    }
   },
   {
