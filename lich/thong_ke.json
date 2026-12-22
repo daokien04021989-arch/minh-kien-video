@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-22T00:37:34.397190+00:00",
+ "cap_nhat": "2026-12-22T14:03:11.585827+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -21,11 +21,11 @@
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
+    "Eng. Rate": 0.93,
+    "Impressions": 108,
+    "Reach": 98,
     "Shares": 0,
-    "Clicks": 0
+    "Clicks": 1
    }
   },
   {
@@ -46,14 +46,14 @@
    "trang_thai": "sent",
    "noi_dung": "Khung cắt chéo 45 độ vì sao kín đẹp? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 2",
    "so_lieu": {
-    "Reactions": 0,
+    "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
+    "Eng. Rate": 2.41,
+    "Video Views": 83,
     "Shares": 0,
     "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
+    "Watch Time (min)": 6.67,
+    "Avg. Watch Time (sec)": 4.26
    }
   },
   {
@@ -77,8 +77,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 226,
-    "Reach": 199,
+    "Impressions": 227,
+    "Reach": 200,
     "Shares": 0,
     "Clicks": 0
    }
@@ -101,14 +101,14 @@
    "trang_thai": "sent",
    "noi_dung": "Cắt sẵn sen hoa, chuồng cọp – về chỉ việc hàn. Cắt laser ống hộp, gia công sắt inox Bắc Ni",
    "so_lieu": {
-    "Reactions": 3,
+    "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 3.26,
-    "Video Views": 92,
+    "Eng. Rate": 4.17,
+    "Video Views": 96,
     "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 8.83,
-    "Avg. Watch Time (sec)": 4.96
+    "Reach": 76,
+    "Watch Time (min)": 9.12,
+    "Avg. Watch Time (sec)": 4.93
    }
   },
   {
@@ -158,12 +158,12 @@
    "so_lieu": {
     "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 1.9,
-    "Video Views": 105,
+    "Eng. Rate": 1.87,
+    "Video Views": 107,
     "Shares": 0,
-    "Reach": 99,
-    "Watch Time (min)": 6.07,
-    "Avg. Watch Time (sec)": 2.99
+    "Reach": 103,
+    "Watch Time (min)": 6.13,
+    "Avg. Watch Time (sec)": 2.93
    }
   },
   {
@@ -216,7 +216,7 @@
     "Eng. Rate": 1.57,
     "Video Views": 127,
     "Shares": 0,
-    "Reach": 126,
+    "Reach": 127,
     "Watch Time (min)": 9.67,
     "Avg. Watch Time (sec)": 3.89
    }
@@ -271,7 +271,7 @@
     "Eng. Rate": 1.89,
     "Video Views": 106,
     "Shares": 0,
-    "Reach": 105,
+    "Reach": 106,
     "Watch Time (min)": 5.73,
     "Avg. Watch Time (sec)": 3.48
    }
@@ -323,12 +323,12 @@
    "so_lieu": {
     "Reactions": 7,
     "Comments": 0,
-    "Eng. Rate": 6.25,
-    "Video Views": 112,
+    "Eng. Rate": 6.19,
+    "Video Views": 113,
     "Shares": 0,
-    "Reach": 111,
-    "Watch Time (min)": 11.08,
-    "Avg. Watch Time (sec)": 4.75
+    "Reach": 112,
+    "Watch Time (min)": 11.18,
+    "Avg. Watch Time (sec)": 4.76
    }
   },
   {
@@ -462,8 +462,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 25,
-    "Reach": 11,
+    "Impressions": 26,
+    "Reach": 12,
     "Shares": 0,
     "Clicks": 0
    }
@@ -555,8 +555,8 @@
    "so_lieu": {
     "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 4.03,
-    "Video Views": 124,
+    "Eng. Rate": 4,
+    "Video Views": 125,
     "Shares": 0,
     "Reach": 124,
     "Watch Time (min)": 15.78,
@@ -699,9 +699,9 @@
     "Eng. Rate": 4.69,
     "Video Views": 128,
     "Shares": 0,
-    "Reach": 127,
-    "Watch Time (min)": 10.48,
-    "Avg. Watch Time (sec)": 4.19
+    "Reach": 128,
+    "Watch Time (min)": 10.7,
+    "Avg. Watch Time (sec)": 4.25
    }
   },
   {
@@ -842,12 +842,12 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0.67,
-    "Video Views": 149,
+    "Eng. Rate": 0.66,
+    "Video Views": 152,
     "Shares": 0,
-    "Reach": 146,
-    "Watch Time (min)": 12.97,
-    "Avg. Watch Time (sec)": 4.6
+    "Reach": 149,
+    "Watch Time (min)": 13,
+    "Avg. Watch Time (sec)": 4.53
    }
   },
   {
@@ -1112,9 +1112,9 @@
     "Eng. Rate": 1.57,
     "Video Views": 127,
     "Shares": 0,
-    "Reach": 126,
+    "Reach": 127,
     "Watch Time (min)": 6.3,
-    "Avg. Watch Time (sec)": 2.64
+    "Avg. Watch Time (sec)": 2.63
    }
   },
   {
@@ -1170,9 +1170,9 @@
     "Eng. Rate": 5.45,
     "Video Views": 110,
     "Shares": 0,
-    "Reach": 109,
+    "Reach": 110,
     "Watch Time (min)": 9,
-    "Avg. Watch Time (sec)": 4.15
+    "Avg. Watch Time (sec)": 4.12
    }
   },
   {
@@ -1328,12 +1328,12 @@
    "so_lieu": {
     "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 2.75,
-    "Video Views": 182,
+    "Eng. Rate": 2.73,
+    "Video Views": 183,
     "Shares": 0,
-    "Reach": 177,
-    "Watch Time (min)": 11.85,
-    "Avg. Watch Time (sec)": 3.47
+    "Reach": 179,
+    "Watch Time (min)": 12.28,
+    "Avg. Watch Time (sec)": 3.56
    }
   },
   {
