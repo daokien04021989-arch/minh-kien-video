@@ -1,6 +1,18 @@
 {
- "cap_nhat": "2026-12-23T06:01:54.610514+00:00",
+ "cap_nhat": "2026-12-23T13:50:31.175066+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-23T04:00:44.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-23T04:00:00.000Z",
