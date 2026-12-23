@@ -1,6 +1,49 @@
 {
- "cap_nhat": "2026-12-22T23:08:33.687662+00:00",
+ "cap_nhat": "2026-12-23T06:01:54.610514+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-23T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Anh em thợ cần cắt sẵn lỗ vít trên ống hộp? Gửi cho anh em thợ cần nhé!\nHành trình xưởng M",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-23T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Anh em thợ cần cắt sẵn lỗ vít trên ống hộp? Gửi cho anh em thợ cần nhé!\nHành trình xưởng M",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-23T04:00:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cắt sẵn lỗ vít trên ống hộp cho anh em thợ. Cắt laser ống hộp, gia công sắt inox Bắc Ninh ",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-21T12:32:22.000Z",
@@ -21,8 +64,8 @@
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
-    "Eng. Rate": 0.93,
-    "Impressions": 108,
+    "Eng. Rate": 0.89,
+    "Impressions": 112,
     "Reach": 98,
     "Shares": 0,
     "Clicks": 1
@@ -37,7 +80,7 @@
     "Reactions": 1,
     "Comments": 0,
     "Eng. Rate": 0.19,
-    "Video Views": 523
+    "Video Views": 519
    }
   },
   {
@@ -77,7 +120,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 227,
+    "Impressions": 230,
     "Reach": 200,
     "Shares": 0,
     "Clicks": 0
@@ -147,7 +190,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 71
+    "Video Views": 74
    }
   },
   {
@@ -488,8 +531,8 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 1.9,
-    "Video Views": 158,
+    "Eng. Rate": 1.89,
+    "Video Views": 159,
     "Shares": 0,
     "Reach": 153,
     "Watch Time (min)": 15.67,
@@ -653,8 +696,8 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 2.46,
-    "Video Views": 122,
+    "Eng. Rate": 2.44,
+    "Video Views": 123,
     "Shares": 0,
     "Reach": 122,
     "Watch Time (min)": 6.38,
@@ -773,8 +816,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 86,
-    "Reach": 74,
+    "Impressions": 89,
+    "Reach": 75,
     "Shares": 0,
     "Clicks": 0
    }
@@ -926,8 +969,8 @@
     "Reactions": 4,
     "Comments": 0,
     "Eng. Rate": 0.54,
-    "Impressions": 931,
-    "Reach": 820,
+    "Impressions": 933,
+    "Reach": 823,
     "Shares": 0,
     "Clicks": 1
    }
@@ -1328,8 +1371,8 @@
    "so_lieu": {
     "Reactions": 5,
     "Comments": 0,
-    "Eng. Rate": 2.69,
-    "Video Views": 186,
+    "Eng. Rate": 2.67,
+    "Video Views": 187,
     "Shares": 0,
     "Reach": 181,
     "Watch Time (min)": 12.52,
@@ -4010,49 +4053,6 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2026-12-23T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Anh em thợ cần cắt sẵn lỗ vít trên ống hộp? Gửi cho anh em thợ cần nhé!\nHành trình xưởng M",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  },
-  {
-   "kenh": "youtube",
-   "gio": "2026-12-23T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Anh em thợ cần cắt sẵn lỗ vít trên ống hộp? Gửi cho anh em thợ cần nhé!\nHành trình xưởng M",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0
-   }
-  },
-  {
-   "kenh": "tiktok",
-   "gio": "2026-12-23T04:00:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Cắt sẵn lỗ vít trên ống hộp cho anh em thợ. Cắt laser ống hộp, gia công sắt inox Bắc Ninh ",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
    }
   }
  ],
