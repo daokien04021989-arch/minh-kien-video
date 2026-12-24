@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-24T13:54:57.800865+00:00",
+ "cap_nhat": "2026-12-24T22:56:47.591212+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -4065,6 +4065,49 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-25T04:00:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Khung giao đi dài nhất bao nhiêu? Gửi cho anh em thợ đang cần nhé!\nHành trình xưởng Minh K",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-25T04:00:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Khung giao đi dài nhất bao nhiêu? Gửi cho anh em thợ đang cần nhé!\nHành trình xưởng Minh K",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-25T04:00:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Khung giao đi dài nhất bao nhiêu? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 28 #",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
    }
   }
  ],
