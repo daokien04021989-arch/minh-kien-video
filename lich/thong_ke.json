@@ -1,6 +1,18 @@
 {
- "cap_nhat": "2026-12-25T06:01:36.976008+00:00",
+ "cap_nhat": "2026-12-25T13:48:59.657733+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-25T04:01:09.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-25T04:00:00.000Z",
@@ -25,7 +37,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 0
+    "Video Views": 40
    }
   },
   {
@@ -80,7 +92,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 344
+    "Video Views": 343
    }
   },
   {
