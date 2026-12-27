@@ -1,16 +1,28 @@
 {
- "cap_nhat": "2026-12-27T13:19:38.590607+00:00",
+ "cap_nhat": "2026-12-27T22:17:06.813054+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-27T12:31:29.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
   {
    "kenh": "youtube",
    "gio": "2026-12-27T12:30:00.000Z",
    "trang_thai": "sent",
    "noi_dung": "Chở hàng lên công trình, anh em thợ chọn cách nào cho khỏi cong? Gửi cho anh em thợ đang c",
    "so_lieu": {
-    "Reactions": 0,
+    "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0
+    "Eng. Rate": 0.12,
+    "Video Views": 807
    }
   },
   {
@@ -34,14 +46,14 @@
    "trang_thai": "sent",
    "noi_dung": "Chở hàng lên công trình cho khỏi cong? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập",
    "so_lieu": {
-    "Reactions": 0,
+    "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
+    "Eng. Rate": 2.44,
+    "Video Views": 82,
     "Shares": 0,
     "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
+    "Watch Time (min)": 11.27,
+    "Avg. Watch Time (sec)": 9.95
    }
   },
   {
@@ -89,14 +101,14 @@
    "trang_thai": "sent",
    "noi_dung": "Khung giao đi dài nhất bao nhiêu? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 28 #",
    "so_lieu": {
-    "Reactions": 2,
+    "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 1.82,
-    "Video Views": 110,
+    "Eng. Rate": 2.63,
+    "Video Views": 114,
     "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 8.63,
-    "Avg. Watch Time (sec)": 4.15
+    "Reach": 105,
+    "Watch Time (min)": 8.77,
+    "Avg. Watch Time (sec)": 4.08
    }
   },
   {
@@ -190,7 +202,7 @@
     "Reactions": 1,
     "Comments": 0,
     "Eng. Rate": 0.19,
-    "Video Views": 520
+    "Video Views": 521
    }
   },
   {
@@ -201,12 +213,12 @@
    "so_lieu": {
     "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 2.2,
-    "Video Views": 91,
+    "Eng. Rate": 2.15,
+    "Video Views": 93,
     "Shares": 0,
     "Reach": 89,
-    "Watch Time (min)": 7.2,
-    "Avg. Watch Time (sec)": 4.11
+    "Watch Time (min)": 7.27,
+    "Avg. Watch Time (sec)": 4.08
    }
   },
   {
@@ -260,8 +272,8 @@
     "Video Views": 101,
     "Shares": 0,
     "Reach": 100,
-    "Watch Time (min)": 9.58,
-    "Avg. Watch Time (sec)": 4.88
+    "Watch Time (min)": 8.13,
+    "Avg. Watch Time (sec)": 4.17
    }
   },
   {
@@ -311,8 +323,8 @@
    "so_lieu": {
     "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 1.5,
-    "Video Views": 133,
+    "Eng. Rate": 1.4,
+    "Video Views": 143,
     "Shares": 0,
     "Reach": 116,
     "Watch Time (min)": 5.97,
@@ -780,7 +792,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 140
+    "Video Views": 141
    }
   },
   {
@@ -941,7 +953,7 @@
     "Reactions": 1,
     "Comments": 0,
     "Eng. Rate": 0.18,
-    "Video Views": 552
+    "Video Views": 553
    }
   },
   {
@@ -998,9 +1010,9 @@
     "Eng. Rate": 0.63,
     "Video Views": 159,
     "Shares": 0,
-    "Reach": 156,
-    "Watch Time (min)": 13.28,
-    "Avg. Watch Time (sec)": 4.43
+    "Reach": 157,
+    "Watch Time (min)": 13.37,
+    "Avg. Watch Time (sec)": 4.41
    }
   },
   {
@@ -1265,9 +1277,9 @@
     "Eng. Rate": 1.54,
     "Video Views": 130,
     "Shares": 0,
-    "Reach": 128,
-    "Watch Time (min)": 6.4,
-    "Avg. Watch Time (sec)": 2.65
+    "Reach": 129,
+    "Watch Time (min)": 6.42,
+    "Avg. Watch Time (sec)": 2.64
    }
   },
   {
