@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-26T21:51:16.029939+00:00",
+ "cap_nhat": "2026-12-27T05:47:23.973876+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -22,8 +22,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 12,
-    "Reach": 5,
+    "Impressions": 18,
+    "Reach": 6,
     "Shares": 0,
     "Clicks": 0
    }
@@ -77,7 +77,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 152,
+    "Impressions": 154,
     "Reach": 140,
     "Shares": 0,
     "Clicks": 0
@@ -883,8 +883,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 89,
-    "Reach": 75,
+    "Impressions": 90,
+    "Reach": 76,
     "Shares": 0,
     "Clicks": 0
    }
@@ -4120,6 +4120,49 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
+   }
+  },
+  {
+   "kenh": "youtube",
+   "gio": "2026-12-27T12:30:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Chở hàng lên công trình, anh em thợ chọn cách nào cho khỏi cong? Gửi cho anh em thợ đang c",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-27T12:30:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Chở hàng lên công trình, anh em thợ chọn cách nào cho khỏi cong? Gửi cho anh em thợ đang c",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-27T12:30:00.000Z",
+   "trang_thai": "scheduled",
+   "noi_dung": "Chở hàng lên công trình cho khỏi cong? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
    }
   }
  ],
