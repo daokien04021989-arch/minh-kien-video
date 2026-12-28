@@ -1,0 +1,13 @@
+{
+ "tiktok": {
+  "id": "6b32de3f61da62bb5d399bb2",
+  "dueAt": "2026-12-29T12:30:00.000Z"
+ },
+ "youtube": {
+  "loi": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+ },
+ "facebook": {
+  "id": "6b32de41fc98c3714259eebe",
+  "dueAt": "2026-12-29T12:30:00.000Z"
+ }
+}
