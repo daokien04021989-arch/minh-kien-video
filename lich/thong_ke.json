@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-27T22:17:06.813054+00:00",
+ "cap_nhat": "2026-12-28T06:37:34.316298+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -34,8 +34,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
+    "Impressions": 99,
+    "Reach": 89,
     "Shares": 0,
     "Clicks": 0
    }
@@ -77,7 +77,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 18,
+    "Impressions": 23,
     "Reach": 6,
     "Shares": 0,
     "Clicks": 0
@@ -186,9 +186,9 @@
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
-    "Eng. Rate": 0.85,
-    "Impressions": 118,
-    "Reach": 98,
+    "Eng. Rate": 0.84,
+    "Impressions": 119,
+    "Reach": 99,
     "Shares": 0,
     "Clicks": 1
    }
@@ -938,8 +938,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 90,
-    "Reach": 76,
+    "Impressions": 91,
+    "Reach": 77,
     "Shares": 0,
     "Clicks": 0
    }
