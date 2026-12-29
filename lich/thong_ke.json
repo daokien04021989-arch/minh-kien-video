@@ -1,6 +1,49 @@
 {
- "cap_nhat": "2026-12-29T07:09:19.919069+00:00",
+ "cap_nhat": "2026-12-29T19:58:45.706105+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-29T12:31:19.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-29T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Làm cổng gấp 4 cánh, anh em thợ bắt đầu từ đâu? Gửi cho anh em thợ đang cần nhé!\nHành trìn",
+   "so_lieu": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Impressions": 0,
+    "Reach": 0,
+    "Shares": 0,
+    "Clicks": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2026-12-29T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cổng gấp 4 cánh bắt đầu từ đâu? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 30 #co",
+   "so_lieu": {
+    "Reactions": 2,
+    "Comments": 0,
+    "Eng. Rate": 2,
+    "Video Views": 100,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 9.17,
+    "Avg. Watch Time (sec)": 4.96
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-27T12:31:29.000Z",
@@ -46,14 +89,14 @@
    "trang_thai": "sent",
    "noi_dung": "Chở hàng lên công trình cho khỏi cong? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập",
    "so_lieu": {
-    "Reactions": 4,
+    "Reactions": 6,
     "Comments": 0,
-    "Eng. Rate": 3.45,
-    "Video Views": 116,
+    "Eng. Rate": 4.84,
+    "Video Views": 124,
     "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 14.72,
-    "Avg. Watch Time (sec)": 8.11
+    "Reach": 84,
+    "Watch Time (min)": 15.78,
+    "Avg. Watch Time (sec)": 8.03
    }
   },
   {
@@ -103,12 +146,12 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 2.56,
-    "Video Views": 117,
+    "Eng. Rate": 2.54,
+    "Video Views": 118,
     "Shares": 0,
-    "Reach": 110,
-    "Watch Time (min)": 9,
-    "Avg. Watch Time (sec)": 4.09
+    "Reach": 114,
+    "Watch Time (min)": 9.02,
+    "Avg. Watch Time (sec)": 4.07
    }
   },
   {
@@ -216,9 +259,9 @@
     "Eng. Rate": 2.08,
     "Video Views": 96,
     "Shares": 0,
-    "Reach": 91,
-    "Watch Time (min)": 7.53,
-    "Avg. Watch Time (sec)": 4.15
+    "Reach": 92,
+    "Watch Time (min)": 6.22,
+    "Avg. Watch Time (sec)": 3.49
    }
   },
   {
@@ -273,7 +316,7 @@
     "Shares": 0,
     "Reach": 101,
     "Watch Time (min)": 8.13,
-    "Avg. Watch Time (sec)": 4.14
+    "Avg. Watch Time (sec)": 4.1
    }
   },
   {
@@ -323,12 +366,12 @@
    "so_lieu": {
     "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 1.27,
-    "Video Views": 157,
+    "Eng. Rate": 1.23,
+    "Video Views": 163,
     "Shares": 0,
-    "Reach": 125,
-    "Watch Time (min)": 6.07,
-    "Avg. Watch Time (sec)": 2.48
+    "Reach": 143,
+    "Watch Time (min)": 6.4,
+    "Avg. Watch Time (sec)": 2.33
    }
   },
   {
@@ -493,7 +536,7 @@
     "Shares": 0,
     "Reach": 113,
     "Watch Time (min)": 11.35,
-    "Avg. Watch Time (sec)": 4.8
+    "Avg. Watch Time (sec)": 4.76
    }
   },
   {
@@ -531,8 +574,8 @@
    "so_lieu": {
     "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 3.48,
-    "Video Views": 115,
+    "Eng. Rate": 3.42,
+    "Video Views": 117,
     "Shares": 0,
     "Reach": 113,
     "Watch Time (min)": 9.43,
@@ -586,8 +629,8 @@
    "so_lieu": {
     "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 3.85,
-    "Video Views": 104,
+    "Eng. Rate": 3.81,
+    "Video Views": 105,
     "Shares": 0,
     "Reach": 103,
     "Watch Time (min)": 5.22,
@@ -651,10 +694,10 @@
    "trang_thai": "sent",
    "noi_dung": "Cắt laser khe định vị dầm hộp – cắm bát vừa khít Anh em thợ nào còn phải đo, lấy dấu rồi c",
    "so_lieu": {
-    "Reactions": 3,
+    "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 1.85,
-    "Video Views": 162,
+    "Eng. Rate": 2.45,
+    "Video Views": 163,
     "Shares": 0,
     "Reach": 157,
     "Watch Time (min)": 15.73,
@@ -1007,8 +1050,8 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0.62,
-    "Video Views": 161,
+    "Eng. Rate": 0.61,
+    "Video Views": 163,
     "Shares": 0,
     "Reach": 157,
     "Watch Time (min)": 13.37,
@@ -4175,37 +4218,6 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2026-12-29T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Làm cổng gấp 4 cánh, anh em thợ bắt đầu từ đâu? Gửi cho anh em thợ đang cần nhé!\nHành trìn",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  },
-  {
-   "kenh": "tiktok",
-   "gio": "2026-12-29T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Cổng gấp 4 cánh bắt đầu từ đâu? Cắt laser ống hộp, gia công sắt inox Bắc Ninh – Tập 30 #co",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
    }
   }
  ],
