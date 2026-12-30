@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-29T19:58:45.706105+00:00",
+ "cap_nhat": "2026-12-30T06:31:02.137696+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -22,8 +22,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
+    "Impressions": 5,
+    "Reach": 3,
     "Shares": 0,
     "Clicks": 0
    }
@@ -62,10 +62,10 @@
    "trang_thai": "sent",
    "noi_dung": "Chở hàng lên công trình, anh em thợ chọn cách nào cho khỏi cong? Gửi cho anh em thợ đang c",
    "so_lieu": {
-    "Reactions": 1,
+    "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 0.12,
-    "Video Views": 816
+    "Eng. Rate": 0.21,
+    "Video Views": 954
    }
   },
   {
@@ -77,8 +77,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 119,
-    "Reach": 97,
+    "Impressions": 124,
+    "Reach": 98,
     "Shares": 0,
     "Clicks": 0
    }
@@ -120,7 +120,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 29,
+    "Impressions": 30,
     "Reach": 7,
     "Shares": 0,
     "Clicks": 0
@@ -245,7 +245,7 @@
     "Reactions": 1,
     "Comments": 0,
     "Eng. Rate": 0.19,
-    "Video Views": 521
+    "Video Views": 522
    }
   },
   {
@@ -3033,7 +3033,7 @@
     "Reactions": 2,
     "Comments": 0,
     "Eng. Rate": 0.26,
-    "Video Views": 766
+    "Video Views": 767
    }
   },
   {
@@ -3061,7 +3061,7 @@
     "Reactions": 5,
     "Comments": 0,
     "Eng. Rate": 0.5,
-    "Video Views": 997
+    "Video Views": 999
    }
   },
   {
@@ -3088,8 +3088,8 @@
    "so_lieu": {
     "Reactions": 4,
     "Comments": 0,
-    "Eng. Rate": 1.2,
-    "Video Views": 333
+    "Eng. Rate": 1.19,
+    "Video Views": 335
    }
   },
   {
