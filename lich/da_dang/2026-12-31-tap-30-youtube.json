@@ -1,5 +1,5 @@
 {
  "youtube": {
-  "loi": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+  "loi": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
  }
 }

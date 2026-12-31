@@ -1,0 +1,13 @@
+{
+ "tiktok": {
+  "id": "6b36d2d57dc5efb273e7ac4a",
+  "dueAt": "2026-12-31T22:25:29.000Z"
+ },
+ "youtube": {
+  "loi": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+ },
+ "facebook": {
+  "id": "6b36d2d6e2ea5b48368768ab",
+  "dueAt": "2026-12-31T22:25:29.000Z"
+ }
+}
