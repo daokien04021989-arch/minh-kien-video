@@ -1,6 +1,18 @@
 {
- "cap_nhat": "2027-01-01T06:56:40.341317+00:00",
+ "cap_nhat": "2027-01-01T19:52:56.006241+00:00",
  "bai": [
+  {
+   "kenh": "facebook",
+   "gio": "2027-01-01T12:31:08.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "",
+   "so_lieu": {
+    "Reach": 0,
+    "Replies": 0,
+    "Reactions": 0,
+    "Shares": 0
+   }
+  },
   {
    "kenh": "facebook",
    "gio": "2026-12-31T22:26:01.000Z",
@@ -15,17 +27,48 @@
   },
   {
    "kenh": "facebook",
-   "gio": "2026-12-31T22:25:29.000Z",
+   "gio": "2027-01-01T12:30:00.000Z",
    "trang_thai": "sent",
-   "noi_dung": "Gửi cho anh em thợ đang cần: cắt sẵn laser, về chỉ việc hàn!\nHành trình xưởng Minh Kiên – ",
+   "noi_dung": "Hoa văn mỹ thuật, anh em thợ có gửi bản vẽ cho xưởng cắt laser được không? Gửi cho anh em ",
    "so_lieu": {
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
+    "Impressions": 143,
+    "Reach": 133,
     "Shares": 0,
     "Clicks": 0
+   }
+  },
+  {
+   "kenh": "tiktok",
+   "gio": "2027-01-01T12:30:00.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Cắt laser hoa văn ống hộp theo bản vẽ – gia công sắt inox Bắc Ninh – Tập 32 #cokhiminhkien",
+   "so_lieu": {
+    "Reactions": 1,
+    "Comments": 0,
+    "Eng. Rate": 1.33,
+    "Video Views": 75,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 3.93,
+    "Avg. Watch Time (sec)": 2.72
+   }
+  },
+  {
+   "kenh": "facebook",
+   "gio": "2026-12-31T22:25:29.000Z",
+   "trang_thai": "sent",
+   "noi_dung": "Gửi cho anh em thợ đang cần: cắt sẵn laser, về chỉ việc hàn!\nHành trình xưởng Minh Kiên – ",
+   "so_lieu": {
+    "Reactions": 1,
+    "Comments": 0,
+    "Eng. Rate": 1.95,
+    "Impressions": 154,
+    "Reach": 127,
+    "Shares": 0,
+    "Clicks": 2
    }
   },
   {
@@ -34,14 +77,14 @@
    "trang_thai": "sent",
    "noi_dung": "Cắt laser ống hộp sẵn, về chỉ việc hàn – gia công sắt inox Bắc Ninh – Tập 31 #cokhiminhkie",
    "so_lieu": {
-    "Reactions": 0,
+    "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
+    "Eng. Rate": 0.88,
+    "Video Views": 114,
     "Shares": 0,
     "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
+    "Watch Time (min)": 10.77,
+    "Avg. Watch Time (sec)": 5.01
    }
   },
   {
@@ -64,12 +107,12 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 3.57,
-    "Video Views": 84,
+    "Eng. Rate": 2.83,
+    "Video Views": 106,
     "Shares": 0,
     "Reach": 0,
-    "Watch Time (min)": 9.15,
-    "Avg. Watch Time (sec)": 5.84
+    "Watch Time (min)": 10.47,
+    "Avg. Watch Time (sec)": 5.2
    }
   },
   {
@@ -81,8 +124,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 38,
-    "Reach": 33,
+    "Impressions": 49,
+    "Reach": 39,
     "Shares": 0,
     "Clicks": 0
    }
@@ -122,12 +165,12 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 2.29,
-    "Video Views": 131,
+    "Eng. Rate": 2.16,
+    "Video Views": 139,
     "Shares": 0,
-    "Reach": 102,
-    "Watch Time (min)": 10.8,
-    "Avg. Watch Time (sec)": 4.35
+    "Reach": 116,
+    "Watch Time (min)": 11,
+    "Avg. Watch Time (sec)": 4.21
    }
   },
   {
@@ -177,12 +220,12 @@
    "so_lieu": {
     "Reactions": 6,
     "Comments": 0,
-    "Eng. Rate": 4.72,
-    "Video Views": 127,
+    "Eng. Rate": 4.62,
+    "Video Views": 130,
     "Shares": 0,
-    "Reach": 124,
-    "Watch Time (min)": 15.93,
-    "Avg. Watch Time (sec)": 7.91
+    "Reach": 126,
+    "Watch Time (min)": 16.18,
+    "Avg. Watch Time (sec)": 7.84
    }
   },
   {
@@ -235,7 +278,7 @@
     "Eng. Rate": 2.5,
     "Video Views": 120,
     "Shares": 0,
-    "Reach": 117,
+    "Reach": 118,
     "Watch Time (min)": 9.08,
     "Avg. Watch Time (sec)": 4.04
    }
@@ -291,8 +334,8 @@
     "Video Views": 126,
     "Shares": 0,
     "Reach": 125,
-    "Watch Time (min)": 8.8,
-    "Avg. Watch Time (sec)": 3.85
+    "Watch Time (min)": 8.03,
+    "Avg. Watch Time (sec)": 3.52
    }
   },
   {
@@ -441,7 +484,7 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 77
+    "Video Views": 78
    }
   },
   {
@@ -452,12 +495,12 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 1.73,
-    "Video Views": 173,
+    "Eng. Rate": 1.69,
+    "Video Views": 177,
     "Shares": 0,
-    "Reach": 159,
-    "Watch Time (min)": 7.38,
-    "Avg. Watch Time (sec)": 2.37
+    "Reach": 165,
+    "Watch Time (min)": 7.4,
+    "Avg. Watch Time (sec)": 2.3
    }
   },
   {
@@ -950,9 +993,9 @@
     "Eng. Rate": 2.29,
     "Video Views": 131,
     "Shares": 0,
-    "Reach": 128,
-    "Watch Time (min)": 6.73,
-    "Avg. Watch Time (sec)": 2.75
+    "Reach": 130,
+    "Watch Time (min)": 6.78,
+    "Avg. Watch Time (sec)": 2.73
    }
   },
   {
@@ -2883,7 +2926,7 @@
     "Reactions": 4,
     "Comments": 0,
     "Eng. Rate": 0.41,
-    "Video Views": 976
+    "Video Views": 983
    }
   },
   {
@@ -4304,37 +4347,6 @@
     "Reach": 26512,
     "Watch Time (min)": 2933.72,
     "Avg. Watch Time (sec)": 4.31
-   }
-  },
-  {
-   "kenh": "facebook",
-   "gio": "2027-01-01T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Hoa văn mỹ thuật, anh em thợ có gửi bản vẽ cho xưởng cắt laser được không? Gửi cho anh em ",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 0,
-    "Reach": 0,
-    "Shares": 0,
-    "Clicks": 0
-   }
-  },
-  {
-   "kenh": "tiktok",
-   "gio": "2027-01-01T12:30:00.000Z",
-   "trang_thai": "scheduled",
-   "noi_dung": "Cắt laser hoa văn ống hộp theo bản vẽ – gia công sắt inox Bắc Ninh – Tập 32 #cokhiminhkien",
-   "so_lieu": {
-    "Reactions": 0,
-    "Comments": 0,
-    "Eng. Rate": 0,
-    "Video Views": 0,
-    "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 0,
-    "Avg. Watch Time (sec)": 0
    }
   }
  ],
