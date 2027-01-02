@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2027-01-02T06:18:59.252691+00:00",
+ "cap_nhat": "2027-01-02T18:24:53.431457+00:00",
  "bai": [
   {
    "kenh": "facebook",
@@ -31,11 +31,11 @@
    "trang_thai": "sent",
    "noi_dung": "Hoa văn mỹ thuật, anh em thợ có gửi bản vẽ cho xưởng cắt laser được không? Gửi cho anh em ",
    "so_lieu": {
-    "Reactions": 0,
+    "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 0,
-    "Impressions": 143,
-    "Reach": 133,
+    "Eng. Rate": 0.99,
+    "Impressions": 203,
+    "Reach": 191,
     "Shares": 0,
     "Clicks": 0
    }
@@ -48,12 +48,12 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 1.33,
-    "Video Views": 75,
+    "Eng. Rate": 1.02,
+    "Video Views": 98,
     "Shares": 0,
     "Reach": 0,
-    "Watch Time (min)": 3.93,
-    "Avg. Watch Time (sec)": 2.72
+    "Watch Time (min)": 5.23,
+    "Avg. Watch Time (sec)": 2.69
    }
   },
   {
@@ -64,9 +64,9 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 1.95,
-    "Impressions": 154,
-    "Reach": 127,
+    "Eng. Rate": 1.88,
+    "Impressions": 160,
+    "Reach": 128,
     "Shares": 0,
     "Clicks": 2
    }
@@ -79,11 +79,11 @@
    "so_lieu": {
     "Reactions": 1,
     "Comments": 0,
-    "Eng. Rate": 0.88,
-    "Video Views": 114,
+    "Eng. Rate": 0.86,
+    "Video Views": 116,
     "Shares": 0,
-    "Reach": 0,
-    "Watch Time (min)": 10.77,
+    "Reach": 42,
+    "Watch Time (min)": 10.92,
     "Avg. Watch Time (sec)": 5.01
    }
   },
@@ -110,7 +110,7 @@
     "Eng. Rate": 2.83,
     "Video Views": 106,
     "Shares": 0,
-    "Reach": 0,
+    "Reach": 103,
     "Watch Time (min)": 10.47,
     "Avg. Watch Time (sec)": 5.2
    }
@@ -124,8 +124,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 49,
-    "Reach": 39,
+    "Impressions": 50,
+    "Reach": 40,
     "Shares": 0,
     "Clicks": 0
    }
@@ -151,8 +151,8 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Impressions": 11,
-    "Reach": 4,
+    "Impressions": 12,
+    "Reach": 5,
     "Shares": 0,
     "Clicks": 0
    }
@@ -165,12 +165,12 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 2.16,
-    "Video Views": 139,
+    "Eng. Rate": 2.14,
+    "Video Views": 140,
     "Shares": 0,
-    "Reach": 116,
-    "Watch Time (min)": 11,
-    "Avg. Watch Time (sec)": 4.21
+    "Reach": 132,
+    "Watch Time (min)": 11.03,
+    "Avg. Watch Time (sec)": 4.19
    }
   },
   {
@@ -223,7 +223,7 @@
     "Eng. Rate": 4.62,
     "Video Views": 130,
     "Shares": 0,
-    "Reach": 126,
+    "Reach": 127,
     "Watch Time (min)": 16.18,
     "Avg. Watch Time (sec)": 7.84
    }
@@ -278,7 +278,7 @@
     "Eng. Rate": 2.5,
     "Video Views": 120,
     "Shares": 0,
-    "Reach": 118,
+    "Reach": 119,
     "Watch Time (min)": 9.08,
     "Avg. Watch Time (sec)": 4.04
    }
@@ -333,9 +333,9 @@
     "Eng. Rate": 3.17,
     "Video Views": 126,
     "Shares": 0,
-    "Reach": 125,
-    "Watch Time (min)": 8.03,
-    "Avg. Watch Time (sec)": 3.52
+    "Reach": 126,
+    "Watch Time (min)": 8.15,
+    "Avg. Watch Time (sec)": 3.54
    }
   },
   {
@@ -385,8 +385,8 @@
    "so_lieu": {
     "Reactions": 2,
     "Comments": 0,
-    "Eng. Rate": 2.08,
-    "Video Views": 96,
+    "Eng. Rate": 2.06,
+    "Video Views": 97,
     "Shares": 0,
     "Reach": 96,
     "Watch Time (min)": 6.8,
@@ -495,12 +495,12 @@
    "so_lieu": {
     "Reactions": 3,
     "Comments": 0,
-    "Eng. Rate": 1.69,
-    "Video Views": 177,
+    "Eng. Rate": 1.64,
+    "Video Views": 183,
     "Shares": 0,
-    "Reach": 165,
-    "Watch Time (min)": 7.4,
-    "Avg. Watch Time (sec)": 2.3
+    "Reach": 170,
+    "Watch Time (min)": 7.83,
+    "Avg. Watch Time (sec)": 2.36
    }
   },
   {
@@ -663,9 +663,9 @@
     "Eng. Rate": 6.09,
     "Video Views": 115,
     "Shares": 0,
-    "Reach": 114,
-    "Watch Time (min)": 11.4,
-    "Avg. Watch Time (sec)": 4.75
+    "Reach": 115,
+    "Watch Time (min)": 11.52,
+    "Avg. Watch Time (sec)": 4.77
    }
   },
   {
@@ -706,9 +706,9 @@
     "Eng. Rate": 3.39,
     "Video Views": 118,
     "Shares": 0,
-    "Reach": 117,
-    "Watch Time (min)": 10.25,
-    "Avg. Watch Time (sec)": 4.73
+    "Reach": 118,
+    "Watch Time (min)": 10.28,
+    "Avg. Watch Time (sec)": 4.71
    }
   },
   {
@@ -761,9 +761,9 @@
     "Eng. Rate": 3.77,
     "Video Views": 106,
     "Shares": 0,
-    "Reach": 105,
-    "Watch Time (min)": 5.23,
-    "Avg. Watch Time (sec)": 2.49
+    "Reach": 106,
+    "Watch Time (min)": 5.32,
+    "Avg. Watch Time (sec)": 2.51
    }
   },
   {
@@ -828,9 +828,9 @@
     "Eng. Rate": 2.42,
     "Video Views": 165,
     "Shares": 0,
-    "Reach": 159,
-    "Watch Time (min)": 15.97,
-    "Avg. Watch Time (sec)": 5.15
+    "Reach": 160,
+    "Watch Time (min)": 16,
+    "Avg. Watch Time (sec)": 5.13
    }
   },
   {
@@ -895,9 +895,9 @@
     "Eng. Rate": 3.85,
     "Video Views": 130,
     "Shares": 0,
-    "Reach": 129,
-    "Watch Time (min)": 16.08,
-    "Avg. Watch Time (sec)": 6.35
+    "Reach": 130,
+    "Watch Time (min)": 16.1,
+    "Avg. Watch Time (sec)": 6.31
    }
   },
   {
@@ -938,9 +938,9 @@
     "Eng. Rate": 2.8,
     "Video Views": 107,
     "Shares": 0,
-    "Reach": 106,
-    "Watch Time (min)": 7.73,
-    "Avg. Watch Time (sec)": 3.65
+    "Reach": 107,
+    "Watch Time (min)": 7.77,
+    "Avg. Watch Time (sec)": 3.64
    }
   },
   {
